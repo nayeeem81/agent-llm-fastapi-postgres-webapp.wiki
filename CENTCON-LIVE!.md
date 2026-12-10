@@ -1,5 +1,7 @@
 # CENTCON LIVE!
 
+<img width="1767" height="470" alt="centcom" src="https://github.com/user-attachments/assets/2679fb45-2fca-4a0c-a7f7-882e9fee41a0" />
+
 
 ## Overview
 
